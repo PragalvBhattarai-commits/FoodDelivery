@@ -1,0 +1,32 @@
+Online Food Delivery System:
+
+Problem Statement:
+An online food delivery platform allows customers to browse restaurants and place food orders.
+Each restaurant has a menu consisting of multiple food items.
+A customer can place an order from one restaurant at a time.
+An order can contain multiple food items with quantities.
+Each order has a total price and an order status (CREATED, CONFIRMED, DELIVERED).
+
+Models:
+Restaurant:
+    attributes: name (String), menu (hashmap of foodItem:price)
+    methods: viewMenu (String)
+             getPrice(String foodItem)
+    constructor: (String name, Hashmap menu)
+
+Main class:
+    1. create hashmap menus and string names for 3 restaurant
+    2. keep track of the total
+    4. if user exits restaurant then reset total, and UserSession
+    5. Give status updates every 3 seconds (CREATED, CONFIRMED, DELIVERED)
+
+Inserting a scanner:
+import java.util.Scanner;
+
+public class Main{
+    public static void main(String args[]) {
+        System.out.println("Enter something: ");
+        Scanner sc = new Scanner(System.in);
+        String userInput = sc.nextLine();
+    }
+}
